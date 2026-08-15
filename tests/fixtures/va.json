@@ -1,0 +1,12 @@
+{
+    "method": "POST",
+    "path": "/v1.0/transfer-va/payment",
+    "timestamp": "2024-01-11T08:57:55+07:00",
+    "rawBody": "{\"partnerServiceId\":\"22691\",\"customerNo\":\"41693898987\",\"virtualAccountNo\":\"2269141693898987\",\"virtualAccountName\":\"Chus Pandi\",\"trxId\":\"INV-000000023220\",\"paymentRequestId\":\"45539\",\"paidAmount\":{\"value\":\"10000.00\",\"currency\":\"IDR\"},\"trxDateTime\":\"2024-01-11T08:57:55+07:00\",\"additionalInfo\":{\"channel\":\"BSI\",\"contractId\":\"ci302a21c9-bb4b-40c5-880d-e99691ed0af9\"}}",
+    "headers": {
+        "x-timestamp": "2024-01-11T08:57:55+07:00",
+        "x-signature": "pg3XcTHFkMpeyW6fTaXk+QyvDfj0TlbQ4isiraar9ia+tCEwG5Pgxuf0t52SSaSMMaiYMMiin/PXo+S+tC2nLuEXoxNu8P0sczRszK/9xOVq4BgwLO63SrVUsmkd4ubBFzv0NFKkjTxwIA9au1FwQMKj7Ygi2vhiJ6z+B/YXu/o35XlnEnAVJJvn6J5cf4cMEos+RPElVBcmWu8dFd6gMIWbRsNH0Lj9vVzn3dgjVbzXftFPeX+XqaObbw/zmxlKeQTOJ06pn5nXyHD7pMqlXLyGMN42OIJSnYet4jgAJPaw/m26jT3nqyqxwwBVk8aZTKRzSU2p43XvbKpr59e19g=="
+    },
+    "source": "synthetic-regression-fixture",
+    "authoritative": false
+}

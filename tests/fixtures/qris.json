@@ -1,0 +1,12 @@
+{
+    "method": "POST",
+    "path": "/v1.0/qr/qr-mpm-notify",
+    "timestamp": "2024-01-11T16:36:57+07:00",
+    "rawBody": "{\"originalReferenceNo\":\"45584\",\"originalPartnerReferenceNo\":\"INV-000000023212\",\"latestTransactionStatus\":\"00\",\"amount\":{\"value\":\"45000\",\"currency\":\"IDR\"},\"additionalInfo\":{\"channel\":\"QRIS\",\"contractId\":\"ci302a21c9-bb4b-40c5-880d-e99691ed0af9\",\"brandName\":\"DANA\",\"rrn\":\"027364710019\"}}",
+    "headers": {
+        "x-timestamp": "2024-01-11T16:36:57+07:00",
+        "x-signature": "rmx/A0G8mo4/C5lvLgVFM/WcP2oO6SSU2hT3/fRmGPhIVIhtiXnTY82cAnM+hV6YPD+58NJiY/A/3ftQa+i+8GSDw81SNLjKiBmUg30ePHKQ468V/V8PoxeDIV/sJ5Ky3/Y+/z4bNDePg6Xk0kprXZKg+5Iy5XwWjhTpuzQ/f42rvzT9CeIisJyjVzFRC/hC9roG31//8K1NGf2rMmgFkHEGPSbwduesA+ros2YXEigTk8tfOZC4RxcAnNHpQwPKbOMTuThbsKJ1/7dWAyqVMAf6k1Q5S4c2H/3OzlTvxgjgsFGBH+i+yx6blGhu/Ve4CCDc74ESz9OEhTWMUM08IA=="
+    },
+    "source": "synthetic-regression-fixture",
+    "authoritative": false
+}
